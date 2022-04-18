@@ -1,8 +1,8 @@
-[[Home]]
+#[[Home]]
 
-## classichomes.com
+# classichomes.com
 
-## designstudio
+# designstudio
 - [[Inspiration Gallery]]
   - [Add A New Model](https://github.com/Classic-Homes/classic-homes-admin/wiki/Inspiration-Gallery-Add-A-New-Model)
   - [Edit A Model](https://github.com/Classic-Homes/classic-homes-admin/wiki/Inspiration-Gallery-Edit-A-Model)
