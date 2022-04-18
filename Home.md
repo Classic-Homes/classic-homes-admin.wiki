@@ -11,6 +11,8 @@ Welcome to the classic-homes-admin wiki!
 ## Classic Homes Website
 Guides related to the admin area for the Classic Homes Website (https://classichomes.com/).
 
+- [[Social Feed Reconnect]]
+
 ## Online Design Studio
 Guides related to the admin area for the Online Design Studio (https://designstudio.classichomes.com/).
 
