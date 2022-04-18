@@ -15,3 +15,6 @@
 > 
 > No problem, just navigate to the "Trash" just under where it says "ODS Models". Locate the model accidently deleted, hover over the name of the model, and select "Restore". Whew!
 {.is-warning}
+
+> Navigate to the Inspration Gallery (https://dev.designstudio.classichomes.com/gallery) and check that everything is displaying as you expect.
+{.is-success}
