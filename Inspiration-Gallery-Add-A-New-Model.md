@@ -14,13 +14,13 @@ Add a new gallery model via the WordPress admin area that will display in the On
 {.is-info}
 
 5. Click "Add Row" under Locations to add a new model location. Model locations are areas in the home that you will feature, for example the kitchen or downstairs rec room. Most models will have a location for each room of the home.
-![odsmodelsaddlocation.png](/ods-models/odsmodelsaddlocation.png)
+![odsmodelsaddlocation](https://user-images.githubusercontent.com/477898/163844755-1a4a0907-51ad-4e20-93fa-ed280e8b912b.png)
 
 6. Fill out the basic information for the location. A diagram showing where each item will be located is below:
-![odsmodelfrontendlocationdisplay.png](/ods-models/odsmodelfrontendlocationdisplay.png)
+![odsmodelfrontendlocationdisplay](https://user-images.githubusercontent.com/477898/163844772-6f5f96f0-9eed-4b78-9422-5e7ee8b0ab19.png)
 
 7. Click "Add Row" to add your first selection. Selections are items or options selected in the model location that a customer can choose to put in their own home.
-![odsmodelsaddlocationrow.png](/ods-models/odsmodelsaddlocationrow.png)
+![odsmodelsaddlocationrow](https://user-images.githubusercontent.com/477898/163844802-edc51a6a-a6f4-4caf-b72c-da50cdc5918c.png)
 
 8. Fill out the selection information and attach an image. Images must be square and 350x350 pixels.
 
