@@ -3,10 +3,10 @@ Add a new gallery model via the WordPress admin area that will display in the On
 1. Log into the Classic Homes WordPress Admin site (https://admin.classichomes.com/wp-admin/).
 
 2. Click on "ODS Models" located in the left hand menu about halfway down.
-![odsmodelsmenuitem.png](/ods-models/odsmodelsmenuitem.png)
+![odsmodelsmenuitem](https://user-images.githubusercontent.com/477898/163844682-13e0a1aa-ace7-4eba-9744-a830b653a106.png)
 
 3. Click "Add New" located in the upper left of the white area of the screen, next to where it says "OSD Models"
-![odsmodelsaddnew.png](/ods-models/odsmodelsaddnew.png)
+![odsmodelsaddnew](https://user-images.githubusercontent.com/477898/163844703-1d2931c5-265f-4b0b-acf6-2cb17ce59ec0.png)
 
 4. Fill out all the basic information for the model, items with a red asterisk are required. All fields are recommended if possible.
 
